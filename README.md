@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/Dedeepyaerkipati/leetcode/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/Dedeepyaerkipati/leetcode/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/Dedeepyaerkipati/leetcode/tree/master/0374-guess-number-higher-or-lower) |
+| [0441-arranging-coins](https://github.com/Dedeepyaerkipati/leetcode/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/Dedeepyaerkipati/leetcode/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Dedeepyaerkipati/leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Dedeepyaerkipati/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/Dedeepyaerkipati/leetcode/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/Dedeepyaerkipati/leetcode/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/Dedeepyaerkipati/leetcode/tree/master/0441-arranging-coins) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dedeepyaerkipati/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Dedeepyaerkipati/leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Dedeepyaerkipati/leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
